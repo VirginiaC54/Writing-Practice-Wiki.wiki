@@ -2,6 +2,10 @@
 
 Here is my text.
 
+Welcome to the Writing-Practice-Wiki wiki!
+
+
+
 |Information type|Description|
  ---|--- 
 |Concept|Use it to provide conceptual information, answering the question "What is this?"| 
@@ -17,5 +21,5 @@ Here is my text.
 
 
 
-Welcome to the Writing-Practice-Wiki wiki!
+
 
